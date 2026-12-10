@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Tối ưu hóa SEO cơ bản để xuất hiện tốt trên Google -->
+    <title>Dịch vụ xe máy và xe máy điện Toàn Thuận | Sửa chữa & Bảo dưỡng</title>
+    <meta name="description" content="Dịch vụ xe máy và xe máy điện Toàn Thuận tại 94/50 Hòa Bình, Phường 5, Quận 11, TP.HCM. Chuyên nâng cấp, sửa chữa, bảo dưỡng xe máy & xe máy điện uy tín, tận tâm. Hotline: 0933372113.">
+    <meta name="keywords" content="Dịch vụ xe máy Toàn Thuận, sửa xe máy điện Toàn Thuận, bảo dưỡng xe máy Quận 11, sửa xe máy điện Quận 11, nâng cấp xe máy điện TP.HCM, 0933372113">
+    <meta name="author" content="Dịch vụ xe máy và xe máy điện Toàn Thuận">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook / Zalo Preview -->
+    <meta property="og:type" content="business.business">
+    <meta property="og:title" content="Dịch vụ xe máy và xe máy điện Toàn Thuận">
+    <meta property="og:description" content="Dịch vụ nâng cấp, sửa chữa, bảo dưỡng xe máy và xe máy điện chuyên nghiệp tại 94/50 Hòa Bình, Phường 5, Quận 11, TP.HCM. Liên hệ: 0933372113.">
+    <meta property="og:locale" content="vi_VN">
+
+    <!-- Dữ liệu có cấu trúc Schema.org (JSON-LD) giúp Google hiển thị thông tin doanh nghiệp địa phương -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MotorcycleRepair",
+      "name": "Dịch vụ xe máy và xe máy điện Toàn Thuận",
+      "description": "Chuyên nâng cấp, sửa chữa, bảo dưỡng xe máy và xe máy điện chuyên nghiệp, tận tâm.",
+      "telephone": "+84933372113",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "94/50 Hòa Bình, Bình Thới",
+        "addressLocality": "Quận 11",
+        "addressRegion": "Thành phố Hồ Chí Minh",
+        "addressCountry": "VN"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+          ],
+          "opens": "07:30",
+          "closes": "20":30"
+        }
+      ],
+      "priceRange": "$$"
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Be Vietnam Pro & Inter cho tiếng Việt sắc nét -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                    },
+                    colors: {
+                        honda: {
+                            red: '#CC0000',
+                            bright: '#E60012',
+                            dark: '#990000',
+                            light: '#FFF5F5',
+                            gray: '#F4F4F6'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 antialiased selection:bg-honda-red selection:text-white">
+
+    <!-- Thanh thông tin nhanh trên cùng (Top Bar) -->
+    <div class="bg-honda-dark text-white text-xs sm:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-location-dot text-red-300"></i>
+                <span>94/50 Hòa Bình, Phường 5, Quận 11, Tp. Hồ Chí Minh</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="hidden md:inline-flex items-center gap-1.5">
+                    <i class="fa-regular fa-clock text-red-300"></i> Mở cửa: 07:30 - 20:30 (Tất cả các ngày)
+                </span>
+                <a href="tel:0933372113" class="font-bold hover:text-red-200 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone-volume"></i> Hotline: 0933.372.113
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header cố định (Sticky Navigation) -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <!-- Logo & Tên thương hiệu -->
+                <a href="#trang-chu" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 md:w-12 md:h-12 bg-honda-red rounded-xl flex items-center justify-center text-white shadow-md group-hover:bg-honda-bright transition">
+                        <!-- Biểu tượng bánh răng & tia sét đại diện xe máy & xe điện -->
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-lg md:text-xl font-extrabold tracking-tight text-honda-red leading-none">TOÀN THUẬN</span>
+                        <span class="block text-[11px] md:text-xs font-semibold text-gray-600 uppercase tracking-wider mt-1">Dịch vụ Xe Máy & Xe Điện</span>
+                    </div>
+                </a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-semibold text-gray-700">
+                    <a href="#trang-chu" class="hover:text-honda-red transition">Trang chủ</a>
+                    <a href="#dich-vu" class="hover:text-honda-red transition">Dịch vụ</a>
+                    <a href="#cam-ket" class="hover:text-honda-red transition">Tại sao chọn chúng tôi</a>
+                    <a href="#dat-lich" class="hover:text-honda-red transition">Đặt lịch hẹn</a>
+                    <a href="#lien-he" class="hover:text-honda-red transition">Liên hệ & Bản đồ</a>
+                </nav>
+
+                <!-- Nút hành động nhanh -->
+                <div class="flex items-center gap-2.5">
+                    <a href="tel:0933372113" class="inline-flex items-center gap-2 bg-honda-red hover:bg-honda-bright text-white font-bold text-sm px-4 py-2.5 rounded-xl shadow-sm transition active:scale-95">
+                        <i class="fa-solid fa-phone"></i>
+                        <span class="hidden sm:inline">0933 372 113</span>
+                        <span class="sm:hidden">Gọi ngay</span>
+                    </a>
+                    <!-- Nút mở menu trên điện thoại -->
+                    <button id="mobile-menu-btn" aria-label="Mở menu" class="md:hidden p-2.5 rounded-xl text-gray-700 hover:bg-gray-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile thả xuống -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#trang-chu" class="mobile-link block px-3 py-2.5 rounded-lg font-semibold text-gray-700 hover:bg-honda-light hover:text-honda-red">Trang chủ</a>
+            <a href="#dich-vu" class="mobile-link block px-3 py-2.5 rounded-lg font-semibold text-gray-700 hover:bg-honda-light hover:text-honda-red">Dịch vụ chuyên nghiệp</a>
+            <a href="#cam-ket" class="mobile-link block px-3 py-2.5 rounded-lg font-semibold text-gray-700 hover:bg-honda-light hover:text-honda-red">Cam kết chất lượng</a>
+            <a href="#dat-lich" class="mobile-link block px-3 py-2.5 rounded-lg font-semibold text-gray-700 hover:bg-honda-light hover:text-honda-red">Đặt lịch bảo dưỡng</a>
+            <a href="#lien-he" class="mobile-link block px-3 py-2.5 rounded-lg font-semibold text-gray-700 hover:bg-honda-light hover:text-honda-red">Địa chỉ & Liên hệ</a>
+        </div>
+    </header>
+
+    <!-- Hero Banner phong cách Head Honda hiện đại -->
+    <section id="trang-chu" class="relative overflow-hidden bg-gradient-to-br from-white via-honda-light/60 to-red-50 border-b border-gray-100">
+        <!-- Họa tiết trang trí góc phải -->
+        <div class="hidden lg:block absolute top-0 right-0 w-1/3 h-full bg-honda-red skew-x-[-12deg] translate-x-20 opacity-95"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Nội dung giới thiệu chính -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-100 text-honda-red text-xs sm:text-sm font-bold">
+                        <span class="w-2 h-2 rounded-full bg-honda-red animate-ping"></span>
+                        CHUYÊN NGHIỆP • TẬN TÂM • MINH BẠCH
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">
+                        Dịch Vụ Xe Máy & Xe Máy Điện <span class="text-honda-red">Toàn Thuận</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-gray-600 leading-relaxed max-w-2xl">
+                        Giải pháp toàn diện cho xe của bạn tại Quận 11, TP. Hồ Chí Minh. Chúng tôi chuyên <strong>nâng cấp, sửa chữa và bảo dưỡng định kỳ</strong> cho tất cả các dòng xe máy phổ thông, xe tay ga, xe côn tay và xe máy điện thế hệ mới.
+                    </p>
+
+                    <!-- Các nút CTA chính -->
+                    <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+                        <a href="#dat-lich" class="inline-flex justify-center items-center gap-2.5 bg-honda-red hover:bg-honda-bright text-white font-bold px-7 py-4 rounded-xl shadow-lg shadow-red-600/20 transition transform hover:-translate-y-0.5">
+                            <i class="fa-regular fa-calendar-check text-lg"></i>
+                            <span>Đặt lịch bảo dưỡng ngay</span>
+                        </a>
+                        <a href="tel:0933372113" class="inline-flex justify-center items-center gap-2.5 bg-white hover:bg-gray-50 text-gray-900 border-2 border-gray-200 hover:border-honda-red font-bold px-7 py-4 rounded-xl transition">
+                            <i class="fa-solid fa-phone-volume text-honda-red text-lg"></i>
+                            <span>Tư vấn: 0933 372 113</span>
+                        </a>
+                    </div>
+
+                    <!-- Thông tin địa chỉ & số liệu nhanh -->
+                    <div class="pt-4 grid grid-cols-3 gap-4 border-t border-gray-200/80 max-w-xl">
+                        <div>
+                            <p class="text-xl sm:text-2xl font-extrabold text-honda-red">100%</p>
+                            <p class="text-xs sm:text-sm text-gray-600 font-medium">Báo giá trước khi làm</p>
+                        </div>
+                        <div>
+                            <p class="text-xl sm:text-2xl font-extrabold text-honda-red">2 Trong 1</p>
+                            <p class="text-xs sm:text-sm text-gray-600 font-medium">Xe xăng & Xe máy điện</p>
+                        </div>
+                        <div>
+                            <p class="text-xl sm:text-2xl font-extrabold text-honda-red">Bảo hành</p>
+                            <p class="text-xs sm:text-sm text-gray-600 font-medium">Phụ tùng chính hãng</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card tóm tắt thông tin cửa hàng nổi bật -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 sm:p-8 relative">
+                        <div class="flex items-center justify-between border-b border-gray-100 pb-4 mb-5">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-honda-red">Thẻ thông tin trung tâm</span>
+                                <h2 class="text-lg font-extrabold text-gray-900 mt-0.5">Toàn Thuận Service Center</h2>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-green-50 text-green-700 text-xs font-bold">
+                                <span class="w-2 h-2 rounded-full bg-green-500"></span> Đang phục vụ
+                            </span>
+                        </div>
+
+                        <ul class="space-y-4 text-sm">
+                            <li class="flex items-start gap-3.5">
+                                <div class="w-9 h-9 rounded-lg bg-honda-light text-honda-red flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-wrench"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-gray-900">Dịch vụ trọng tâm</p>
+                                    <p class="text-gray-600 mt-0.5">Nâng cấp, sửa chữa, bảo dưỡng xe máy & xe máy điện.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                                <div class="w-9 h-9 rounded-lg bg-honda-light text-honda-red flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-gray-900">Địa chỉ trung tâm</p>
+                                    <p class="text-gray-600 mt-0.5">94/50 Hòa Bình, Phường 5, Quận 11, Tp. Hồ Chí Minh</p>
+                                    <a href="https://www.google.com/maps/search/?api=1&query=94/50+Hòa+Bình,+Bình+Thới,+Tp.+Hồ+Chí+Minh" target="_blank" rel="noopener" class="inline-flex items-center gap-1 text-honda-red font-semibold text-xs mt-1 hover:underline">
+                                        Xem chỉ đường trên Google Maps <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                                <div class="w-9 h-9 rounded-lg bg-honda-light text-honda-red flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-gray-900">Tổng đài hỗ trợ & Cứu hộ</p>
+                                    <a href="tel:0933372113" class="text-lg font-extrabold text-honda-red hover:underline">0933 372 113</a>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="mt-6 pt-5 border-t border-gray-100 flex gap-3">
+                            <a href="tel:0933372113" class="flex-1 text-center bg-honda-red hover:bg-honda-bright text-white font-bold py-3 rounded-xl text-sm transition">
+                                <i class="fa-solid fa-phone mr-1.5"></i> Gọi điện ngay
+                            </a>
+                            <a href="https://zalo.me/0933372113" target="_blank" rel="noopener" class="flex-1 text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl text-sm transition">
+                                <i class="fa-solid fa-comment-dots mr-1.5"></i> Nhắn Zalo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần Dịch vụ chính -->
+    <section id="dich-vu" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Tiêu đề mục -->
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-honda-red font-bold text-sm uppercase tracking-widest">Dịch vụ của chúng tôi</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 mt-2">
+                    Chăm Sóc Toàn Diện Cho Xe Máy & Xe Máy Điện
+                </h2>
+                <div class="w-20 h-1.5 bg-honda-red mx-auto mt-4 rounded-full"></div>
+                <p class="text-gray-600 mt-4 text-sm sm:text-base">
+                    Quy trình chuẩn mực, trang thiết bị chẩn đoán hiện đại đáp ứng mọi nhu cầu từ bảo dưỡng cơ bản đến nâng cấp chuyên sâu.
+                </p>
+            </div>
+
+            <!-- 3 Cột Dịch Vụ Chính -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Dịch vụ 1: Bảo dưỡng -->
+                <div class="group bg-white rounded-2xl border border-gray-200 hover:border-honda-red p-7 shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-honda-light group-hover:bg-honda-red text-honda-red group-hover:text-white flex items-center justify-center text-2xl transition duration-300 mb-6">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-gray-900 mb-3">1. Bảo Dưỡng Định Kỳ</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-5">
+                            Giúp xe luôn vận hành êm ái, tiết kiệm nhiên liệu/điện năng và kéo dài tuổi thọ động cơ theo tiêu chuẩn hãng.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-gray-700">
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Thay nhớt máy, nhớt hộp số chính hãng</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Vệ sinh nồi xe tay ga, kim phun xăng điện tử FI</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Kiểm tra hệ thống phanh, lốp, nhông sên dĩa</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Bảo trì, kiểm tra dung lượng pin & ắc quy xe điện</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-7 pt-4 border-t border-gray-100">
+                        <a href="#dat-lich" onclick="selectService('Bảo dưỡng định kỳ')" class="inline-flex items-center gap-2 text-honda-red font-bold text-sm hover:gap-3 transition-all">
+                            Đặt lịch bảo dưỡng <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Dịch vụ 2: Sửa chữa -->
+                <div class="group bg-white rounded-2xl border-2 border-honda-red p-7 shadow-md hover:shadow-xl transition duration-300 flex flex-col justify-between relative">
+                    <span class="absolute -top-3.5 right-6 bg-honda-red text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                        Phổ biến nhất
+                    </span>
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-honda-red text-white flex items-center justify-center text-2xl mb-6 shadow-md shadow-red-600/20">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-gray-900 mb-3">2. Sửa Chữa Chuyên Sâu</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-5">
+                            Khắc phục triệt để mọi pan bệnh từ cơ khí động cơ xăng đến hệ thống mạch điện phức tạp trên xe máy điện.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-gray-700">
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Đọc & xóa lỗi hệ thống phun xăng điện tử FI</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Làm máy, đại tu động cơ xe số & xe tay ga</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Sửa chữa IC điều tốc, động cơ điện, tay ga xe điện</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Xử lý hệ thống điện, khóa Smartkey, sạc, đề</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-7 pt-4 border-t border-gray-100">
+                        <a href="#dat-lich" onclick="selectService('Sửa chữa xe máy / xe điện')" class="inline-flex items-center gap-2 text-honda-red font-bold text-sm hover:gap-3 transition-all">
+                            Đặt lịch kiểm tra & sửa chữa <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Dịch vụ 3: Nâng cấp -->
+                <div class="group bg-white rounded-2xl border border-gray-200 hover:border-honda-red p-7 shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-honda-light group-hover:bg-honda-red text-honda-red group-hover:text-white flex items-center justify-center text-2xl transition duration-300 mb-6">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-gray-900 mb-3">3. Nâng Cấp Xe Máy & Xe Điện</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-5">
+                            Nâng tầm trải nghiệm lái an toàn, mạnh mẽ và thẩm mỹ hơn với các giải pháp nâng cấp chuẩn kỹ thuật.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-gray-700">
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Nâng cấp đèn Bi-LED tăng sáng an toàn ban đêm</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Nâng cấp hệ thống phanh đĩa, phuộc nhún êm ái</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Tối ưu truyền động, làm nồi bốc mượt cho xe ga</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-honda-red text-xs"></i>
+                                <span>Nâng cấp Pin Lithium dung lượng cao cho xe điện</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-7 pt-4 border-t border-gray-100">
+                        <a href="#dat-lich" onclick="selectService('Nâng cấp xe máy / xe điện')" class="inline-flex items-center gap-2 text-honda-red font-bold text-sm hover:gap-3 transition-all">
+                            Tư vấn gói nâng cấp <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần Cam kết chất lượng (Tone Đỏ Honda nổi bật) -->
+    <section id="cam-ket" class="py-16 bg-honda-red text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-2xl sm:text-3xl font-extrabold">Tại Sao Khách Hàng Tin Chọn Toàn Thuận?</h2>
+                <p class="text-red-100 mt-3 text-sm sm:text-base">
+                    Chúng tôi đặt sự an toàn và hài lòng của khách hàng lên hàng đầu trong từng chi tiết sửa chữa.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+                    <div class="w-12 h-12 rounded-xl bg-white text-honda-red flex items-center justify-center text-xl mb-4 font-bold">
+                        <i class="fa-solid fa-user-gear"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Kỹ Thuật Viên Giỏi</h3>
+                    <p class="text-red-100 text-sm leading-relaxed">
+                        Am hiểu sâu cấu tạo cả xe máy truyền thống lẫn công nghệ xe máy điện hiện đại.
+                    </p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+                    <div class="w-12 h-12 rounded-xl bg-white text-honda-red flex items-center justify-center text-xl mb-4 font-bold">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Báo Giá Minh Bạch</h3>
+                    <p class="text-red-100 text-sm leading-relaxed">
+                        Kiểm tra kỹ lưỡng, tư vấn rõ ràng và báo giá chi tiết trước khi tiến hành thay thế.
+                    </p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+                    <div class="w-12 h-12 rounded-xl bg-white text-honda-red flex items-center justify-center text-xl mb-4 font-bold">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Phụ Tùng Chất Lượng</h3>
+                    <p class="text-red-100 text-sm leading-relaxed">
+                        Cam kết sử dụng phụ tùng chính hãng, nguồn gốc rõ ràng và có chế độ bảo hành chu đáo.
+                    </p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+                    <div class="w-12 h-12 rounded-xl bg-white text-honda-red flex items-center justify-center text-xl mb-4 font-bold">
+                        <i class="fa-solid fa-stopwatch"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Nhanh Chóng & Tận Tâm</h3>
+                    <p class="text-red-100 text-sm leading-relaxed">
+                        Hỗ trợ đặt lịch trước không phải chờ đợi lâu, khu vực tiếp khách sạch sẽ, thoáng mát.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phần Đặt Lịch Hẹn & Thông Tin Liên Hệ -->
+    <section id="dat-lich" class="py-16 md:py-24 bg-honda-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                
+                <!-- Cột Form Đặt Lịch Hẹn -->
+                <div class="lg:col-span-7 bg-white rounded-2xl shadow-lg border border-gray-100 p-6 sm:p-10">
+                    <span class="text-honda-red font-bold text-xs uppercase tracking-widest">Tiết kiệm thời gian chờ đợi</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900 mt-1">Đặt Lịch Dịch Vụ Trực Tuyến</h2>
+                    <p class="text-gray-600 text-sm mt-2 mb-6">
+                        Điền thông tin bên dưới, kỹ thuật viên <strong>Toàn Thuận</strong> sẽ liên hệ xác nhận ngay cho bạn.
+                    </p>
+
+                    <form id="booking-form" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="customer-name" class="block text-sm font-bold text-gray-700 mb-1.5">Họ và tên của bạn *</label>
+                                <input type="text" id="customer-name" required placeholder="Ví dụ: Nguyễn Văn An"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-honda-red focus:ring-2 focus:ring-red-200 outline-none text-sm transition">
+                            </div>
+                            <div>
+                                <label for="customer-phone" class="block text-sm font-bold text-gray-700 mb-1.5">Số điện thoại liên hệ *</label>
+                                <input type="tel" id="customer-phone" required placeholder="Ví dụ: 0933xxxxxx"
+                                    class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-honda-red focus:ring-2 focus:ring-red-200 outline-none text-sm transition">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="vehicle-type" class="block text-sm font-bold text-gray-700 mb-1.5">Dòng xe của bạn *</label>
+                                <select id="vehicle-type" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-honda-red focus:ring-2 focus:ring-red-200 outline-none text-sm bg-white transition">
+                                    <option value="Xe tay ga (Air Blade, Vision, SH, Lead...)">Xe tay ga (Air Blade, Vision, SH...)</option>
+                                    <option value="Xe số (Wave, Future, Sirius...)">Xe số (Wave, Future, Sirius...)</option>
+                                    <option value="Xe côn tay (Winner, Exciter...)">Xe côn tay (Winner, Exciter...)</option>
+                                    <option value="Xe máy điện (VinFast, Yadea, Dat Bike, Pega...)">Xe máy điện (VinFast, Yadea, Dat Bike...)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="service-type" class="block text-sm font-bold text-gray-700 mb-1.5">Dịch vụ cần thực hiện *</label>
+                                <select id="service-type" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-honda-red focus:ring-2 focus:ring-red-200 outline-none text-sm bg-white transition">
+                                    <option value="Bảo dưỡng định kỳ">Bảo dưỡng định kỳ</option>
+                                    <option value="Sửa chữa xe máy / xe điện">Sửa chữa xe máy / xe điện</option>
+                                    <option value="Nâng cấp xe máy / xe điện">Nâng cấp xe máy / xe điện</option>
+                                    <option value="Kiểm tra tổng quát & Tư vấn">Kiểm tra tổng quát & Tư vấn</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="booking-note" class="block text-sm font-bold text-gray-700 mb-1.5">Tình trạng xe hoặc thời gian dự kiến đến</label>
+                            <textarea id="booking-note" rows="3" placeholder="Ví dụ: Xe chạy bị rung đầu, muốn ghé lúc 9h sáng mai..."
+                                class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-honda-red focus:ring-2 focus:ring-red-200 outline-none text-sm transition"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-honda-red hover:bg-honda-bright text-white font-bold py-4 rounded-xl shadow-lg shadow-red-600/20 transition flex items-center justify-center gap-2 text-base">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Xác Nhận Đặt Lịch Hẹn</span>
+                        </button>
+                    </form>
+
+                    <!-- Hộp thông báo xác nhận sau khi gửi form -->
+                    <div id="booking-success" class="hidden mt-6 p-5 rounded-xl bg-green-50 border border-green-200 text-green-900">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-600 text-xl mt-0.5"></i>
+                            <div class="space-y-1.5">
+                                <h4 class="font-bold text-base">Đã ghi nhận yêu cầu đặt lịch của bạn!</h4>
+                                <p id="booking-summary-text" class="text-sm text-green-800"></p>
+                                <p class="text-xs text-green-700 pt-1">
+                                    Để được hỗ trợ khẩn cấp, quý khách có thể gọi trực tiếp <a href="tel:0933372113" class="font-bold underline">0933 372 113</a>.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột Thông Tin Liên Hệ & Bản Đồ -->
+                <div id="lien-he" class="lg:col-span-5 space-y-6">
+                    <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-6 sm:p-8">
+                        <h3 class="text-xl font-extrabold text-gray-900 mb-5 flex items-center gap-2.5">
+                            <span class="w-2 h-6 bg-honda-red rounded-full"></span>
+                            Thông Tin Liên Hệ
+                        </h3>
+
+                        <div class="space-y-4 text-sm">
+                            <div class="p-4 rounded-xl bg-honda-light/70 border border-red-100">
+                                <p class="text-xs font-bold text-honda-red uppercase">Tên đơn vị</p>
+                                <p class="font-extrabold text-gray-900 text-base mt-0.5">
+                                    Dịch vụ xe máy và xe máy điện Toàn Thuận
+                                </p>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 pt-1">
+                                <i class="fa-solid fa-location-dot text-honda-red text-lg mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-900">Địa chỉ cửa hàng:</p>
+                                    <p class="text-gray-600 mt-0.5">94/50 Hòa Bình, Phường 5, Quận 11, Tp. Hồ Chí Minh</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <i class="fa-solid fa-phone-volume text-honda-red text-lg mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-900">Điện thoại / Zalo:</p>
+                                    <a href="tel:0933372113" class="text-lg font-extrabold text-honda-red hover:underline">0933 372 113</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <i class="fa-solid fa-clock text-honda-red text-lg mt-1"></i>
+                                <div>
+                                    <p class="font-bold text-gray-900">Giờ làm việc:</p>
+                                    <p class="text-gray-600 mt-0.5">07:30 – 20:30 (Thứ 2 đến Chủ Nhật)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Nhúng bản đồ Google Maps trực quan -->
+                        <div class="mt-6 rounded-xl overflow-hidden border border-gray-200 shadow-inner">
+                            <iframe 
+                                title="Bản đồ Trung tâm dịch vụ xe máy và xe máy điện Toàn Thuận"
+                                src="https://maps.google.com/maps?q=94/50%20H%C3%B2a%20B%C3%ACnh,%20B%C3%ACnh%20Th%E1%BB%9Bi,%20Tp.%20H%E1%BB%93%20Ch%C3%AD%20Minh&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                                class="w-full h-56 border-0"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+
+                        <a href="https://www.google.com/maps/search/?api=1&query=94/50+Hòa+Bình,+Bình+Thới,+Tp.+Hồ+Chí+Minh" target="_blank" rel="noopener"
+                           class="mt-4 w-full inline-flex items-center justify-center gap-2 bg-gray-900 hover:bg-gray-800 text-white font-bold py-3 rounded-xl text-sm transition">
+                            <i class="fa-solid fa-diamond-turn-right text-honda-bright"></i>
+                            <span>Mở Google Maps Chỉ Đường</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer chuyên nghiệp -->
+    <footer class="bg-gray-950 text-gray-300 pt-12 pb-24 md:pb-12 border-t-4 border-honda-red">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-gray-800">
+                <div>
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <span class="w-8 h-8 rounded-lg bg-honda-red text-white flex items-center justify-center font-bold">
+                            <i class="fa-solid fa-wrench text-sm"></i>
+                        </span>
+                        <span class="text-lg font-extrabold text-white tracking-wide">TOÀN THUẬN</span>
+                    </div>
+                    <p class="text-sm text-gray-400 leading-relaxed">
+                        Dịch vụ xe máy và xe máy điện Toàn Thuận – Chuyên nâng cấp, sửa chữa, bảo dưỡng xe máy và xe máy điện uy tín tại TP. Hồ Chí Minh.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Dịch vụ chính</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#dich-vu" class="hover:text-white transition">• Bảo dưỡng định kỳ xe máy & xe điện</a></li>
+                        <li><a href="#dich-vu" class="hover:text-white transition">• Sửa chữa động cơ, hệ thống điện FI & IC</a></li>
+                        <li><a href="#dich-vu" class="hover:text-white transition">• Nâng cấp hiệu suất, ánh sáng, phanh, pin</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Liên hệ trực tiếp</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-location-dot text-honda-bright mt-1"></i>
+                            <span>94/50 Hòa Bình, Phường 5, Quận 11, Tp. Hồ Chí Minh</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fa-solid fa-phone text-honda-bright"></i>
+                            <a href="tel:0933372113" class="text-white font-bold hover:text-honda-bright transition">0933 372 113</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 text-center text-xs text-gray-500">
+                © <span id="current-year"></span> Dịch vụ xe máy và xe máy điện Toàn Thuận hân hạnh phục vụ quý khách.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Thanh nút liên hệ nhanh cố định ở góc màn hình (Floating Action Buttons) -->
+    <div class="fixed bottom-4 right-4 z-50 flex flex-col gap-3">
+        <!-- Nút Zalo -->
+        <a href="https://zalo.me/0933372113" target="_blank" rel="noopener" aria-label="Nhắn tin Zalo"
+           class="group flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-full shadow-lg transition transform hover:scale-105">
+            <span class="font-extrabold text-xs bg-white text-blue-600 px-1.5 py-0.5 rounded">Zalo</span>
+            <span class="text-sm font-bold hidden sm:inline">Chat tư vấn</span>
+        </a>
+        <!-- Nút Gọi điện -->
+        <a href="tel:0933372113" aria-label="Gọi ngay 0933372113"
+           class="flex items-center gap-2.5 bg-honda-red hover:bg-honda-bright text-white px-4 py-3.5 rounded-full shadow-xl shadow-red-600/30 transition transform hover:scale-105">
+            <i class="fa-solid fa-phone-volume animate-bounce"></i>
+            <span class="text-sm font-extrabold">0933 372 113</span>
+        </a>
+    </div>
+
+    <script>
+        // Cập nhật năm hiện tại ở Footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Đóng/mở menu trên thiết bị di động
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Tự động chọn dịch vụ khi bấm vào thẻ dịch vụ
+        function selectService(serviceName) {
+            const serviceSelect = document.getElementById('service-type');
+            if (serviceSelect) {
+                serviceSelect.value = serviceName;
+            }
+        }
+
+        // Xử lý gửi form đặt lịch hẹn trực tuyến
+        const bookingForm = document.getElementById('booking-form');
+        const bookingSuccess = document.getElementById('booking-success');
+        const bookingSummaryText = document.getElementById('booking-summary-text');
+
+        bookingForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const name = document.getElementById('customer-name').value.trim();
+            const phone = document.getElementById('customer-phone').value.trim();
+            const vehicle = document.getElementById('vehicle-type').value;
+            const service = document.getElementById('service-type').value;
+
+            bookingSummaryText.innerHTML = `Cảm ơn anh/chị <strong>${name}</strong> (SĐT: <strong>${phone}</strong>) đã đặt lịch dịch vụ <strong>${service}</strong> cho dòng <strong>${vehicle}</strong> tại Toàn Thuận (94/50 Hòa Bình, P.5, Quận 11).`;
+            
+            bookingSuccess.classList.remove('hidden');
+            bookingForm.reset();
+            bookingSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+    </script>
+</body>
+</html>
